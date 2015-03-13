@@ -37,13 +37,6 @@ Returns:
 
 which in online JSON editor looks like this:
 
-
-[image:118]
-    JSON representation of metadata
-
-
-
-
 Data Access
 -----------
 The actual data associated with the dataset is stored within:
@@ -64,13 +57,6 @@ Will have as output
     {"items": [{"field_8": "0,0", "field_6": "0,0", "field_7": "0,0", "field_4": "11,0", "field_5": "11,0", "field_2": "10,5", "field_3": "10,5", "field_1": "1.European Union (27 countries)"}, {"field_8": "1,4", "field_6": "0,0", "field_7": "1,4", "field_4": "9,0", "field_5": "7,6", "field_2": "7,6", "field_3": "7,6", "field_1": "Belgium"}, {"field_8": "-0,6", "field_6": "3,0", "field_7": "2,4", "field_4": "13,4", "field_5": "11,0", "field_2": "13,8", "field_3": "10,8", "field_1": "Bulgaria"}, {"field_8": "0,0", "field_6": "-2,2", "field_7": "-2,2", "field_4": "6,2", "field_5": "8,4", "field_2": "6,0", "field_3": "8,2", "field_1": "Czech Republic"}, {"field_8": "-0,4", "field_6": "0,2", "field_7": "-0,2", "field_4": "6,9", "field_5": "7,1", "field_2": "7,7", "field_3": "7,5", "field_1": "Denmark"}, {"field_8": "0,2", "field_6": "0,5", "field_7": "0,7", "field_4": "5,7", "field_5": "5,0", "field_2": "5,7", "field_3": "5,2", 
     ….
     ""min": 0, "dataType": "string", "max": 0, "format": {"width": null, "position": 6}, "label": "2013M04 Diff", "uniqueValues": ["0,7", "0,6", "0,5", "0,4", "0,3", "0,0", "1,4", "0,9", "1,1", "2,4", "3,8", "4,6", "2013M04 Diff", "-2,0", "-6,9", "-1,7", "-1,5", "-1,2", "-0,7", "-2,4", "-0,2", "-2,2", "0,8"], "timezone": 0, "dataTypeQualifier": "qualitative"}, {"name": "field_8", "min": 0, "dataType": "string", "max": 0, "format": {"width": null, "position": 7}, "label": "Diff Growth", "uniqueValues": ["0,6", "0,3", "0,2", "0,1", "0,0", "-2,5", "-0,6", "1,4", "-0,4", "-0,2", "1,0", "0,8", "-0,7", "-0,8", "-0,1", "Diff Growth", "-1,0", "-1,1"], "timezone": 0, "dataTypeQualifier": "qualitative"}], "id": 1, "datasetId": "33ad5b83-cb8a-4d6f-916f-a4eb6cbd878a", "description": ""}}
-
-which in online JSON editor looks like this:
-
-
-[image:119]
-    JSON representation of data
-
 
 
 Filters and offset
