@@ -3,9 +3,7 @@ API Reference
 The ENGAGE platform offers its services via its Application Programming Interface (API). The API provides programmatic access to the ENGAGE Platform system. 
 The API is a  [REST-style API](http://en.wikipedia.org/wiki/Representational_state_transfer)
 
-> WARNING
-> -------
-> Should you try the following URLs in your browser, be warned you WILL need to append ?format=json (or xml or yaml) to the URL. Your browser requests application/xml before application/json, so you’ll always get back XML if you don’t specify it.That’s also why it’s recommended that you explore via curl, because you avoid your browser’s opinionated requests.
+> Warning: Should you try the following URLs in your browser, be warned you WILL need to append ?format=json (or xml or yaml) to the URL. Your browser requests application/xml before application/json, so you’ll always get back XML if you don’t specify it.That’s also why it’s recommended that you explore via curl, because you avoid your browser’s opinionated requests.
 
 Using the API you can access most information contained within the ENGAGE platform entities.
 
