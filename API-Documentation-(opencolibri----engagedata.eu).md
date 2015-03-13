@@ -1,28 +1,11 @@
-#About the ENGAGE API
-The intent of the ENGAGE API is to allow third parties to develop applications that can communicate with the ENGAGE Services infrastructure in order to automatically retrieve datasets or automate dataset publication to the ENGAGE portal. Although provided through a single, unified interface, conceptually the API consists of two components that address different needs and user classes:
-
-The Search API can be accessed by any user and addresses the needs of software developers and mash-up creators who require easy programmatic access to open government data, in order to automatically process or visualize datasets, as well as combine information with other data sources. The Search API provides full read access to the dataset catalogue and implements the same discovery mechanisms as the website. Furthermore, the Search API provides a SPARQL endpoint in order to allow users to query data in a way compliant to the Linked Data principles and standard practices.
-
-The Publish API allows public sector organizations to integrate the publishing workflow in their own dataset management systems and submit or update their datasets to ENGAGE automatically, by offering programmatic access to all dataset management features exposed by the ENGAGE website. For instance, this feature would allow publishers to automatically register or publish their datasets, through their own dataset management system, in the respective national open government data portal as well as the ENGAGE website simultaneously.
-
-The API is complementary to the ENGAGE Services Website and exposes the same functionality in terms of searching, browsing, dataset retrieval and dataset management. Compared to the website, the following restrictions apply to the functionality provided by the ENGAGE API:
-
-Visitors cannot access user information, register new user accounts or update their credentials.
-Users receive read-only access to submitted suggestions.
-Users receive read-only access to comments and ratings for all types of content.
-Users cannot access the documentation.
-Users cannot subscribe to automatic notification features. However, notifications are available in machine-processable form through RSS feeds by the ENGAGE Services website.
-Registered users cannot submit curated and modified datasets. The Publish API is exclusive to authorized publishers representing public-sector organizations. However, this functionality may be offered in future releases if there is sufficient demand.
-The ENGAGE staff cannot moderate content or access administrative features because of particular reasons.
-
 API Reference
 =============
 The ENGAGE platform offers its services via its Application Programming Interface (API). The API provides programmatic access to the ENGAGE Platform system. 
 The API is a  [REST-style API](http://en.wikipedia.org/wiki/Representational_state_transfer)
 
-    WARNING
-    -------
-    Should you try the following URLs in your browser, be warned you WILL need to append ?format=json (or xml or yaml) to the URL. Your browser requests application/xml before application/json, so you’ll always get back XML if you don’t specify it.That’s also why it’s recommended that you explore via curl, because you avoid your browser’s opinionated requests.
+> WARNING
+> -------
+> Should you try the following URLs in your browser, be warned you WILL need to append ?format=json (or xml or yaml) to the URL. Your browser requests application/xml before application/json, so you’ll always get back XML if you don’t specify it.That’s also why it’s recommended that you explore via curl, because you avoid your browser’s opinionated requests.
 
 Using the API you can access most information contained within the ENGAGE platform entities.
 
